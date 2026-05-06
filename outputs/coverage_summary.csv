@@ -1,0 +1,4 @@
+coverage_type,policies,premium,claims,profit,loss_ratio
+Premium,209,449633.94,168625.14,281008.8,0.375
+Basic,307,415423.96,148201.26,267222.7,0.3567
+Standard,484,784147.33,155002.59,629144.74,0.1977
